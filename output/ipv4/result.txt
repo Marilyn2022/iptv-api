@@ -1,6 +1,5 @@
 📺央视频道,#genre#
-CCTV-3,http://116.52.173.166:1234/624878271
-CCTV-3,http://116.52.173.166:1234/624878271
+CCTV-4,http://116.52.173.166:1234/631780421
 CCTV-4,http://116.52.173.166:1234/631780421
 CCTV-5,http://116.52.173.166:1234/641886683
 CCTV-5+,http://116.52.173.166:1234/641886773
@@ -463,18 +462,16 @@ ICU病房,https://hlsdofviewmgspvod.aikan.miguvideo.com/depository_yqv/asset/zhe
 🎬电影频道,#genre#
 CHC家庭影院,http://116.52.173.166:1234/644368373
 CHC动作电影,http://116.52.173.166:1234/644368714
-CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
-CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
 CHC高清电影,http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv
 CHC高清电影,http://120.198.95.220:9901/tsfile/live/1038_1.m3u8?key=txiptv
+CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
+CHC高清电影,http://dassby.qqff.top:99/live/CHC高清/index.m3u8
 CHC高清电影,rtsp://115.153.247.80/PLTV/88888888/224/3221226990/86128784.smil
 纬来电影,http://free.cnlive.club/channel/581b458b.m3u8?q=111.170.171.148
 纬来电影,http://free.cnlive.club/channel/581b458b.m3u8?q=111.170.171.148
 经典电影,https://txmov2.a.kwimgs.com/bs3/video-hls/5211790793651941963_hlsb.m3u8
 天映经典,http://fbd48279.ott.oxtvs.com/ott/?q=9222549520c295e029ec6ff9d9f66695&id=4921
-天映经典,http://74.91.26.218:82/live/tyjd.m3u8
 天映经典,http://fbd48279.ott.oxtvs.com/ott/?q=9222549520c295e029ec6ff9d9f66695&id=4921
-天映经典,http://74.91.26.218:82/live/tyjd.m3u8
 天映经典,http://free.cnlive.club/channel/n7e49c99a.m3u8
 
 ☘️地方影视,#genre#
@@ -489,16 +486,14 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 浙江教科影视,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 湖北影视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000518#
 湖北影视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000518#
-四川影视文艺,http://171.213.151.14:8188/udp/239.93.0.166:5140
-四川影视文艺,http://171.213.151.14:8188/udp/239.93.0.166:5140
 
 📡卫视频道,#genre#
 广东卫视,http://116.52.173.166:1234/608831231
-浙江卫视,http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8
 浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
-北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
+浙江卫视,http://l.cztvcloud.com/channels/lantian/SXpinghu3/720p.m3u8
 北京卫视,http://116.52.173.166:1234/630287636
+北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
+北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
 湖北卫视,http://116.52.173.166:1234/947472496
 黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
 黑龙江卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000175
@@ -508,87 +503,85 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 重庆卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000418#
 东方卫视,http://116.52.173.166:1234/651632648
 东方卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000198#
-东南卫视,http://satellitepull.cnr.cn/live/wx32fjws/playlist.m3u8
 东南卫视,http://116.52.173.166:1234/849116810
+东南卫视,http://satellitepull.cnr.cn/live/wx32fjws/playlist.m3u8
 东南卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000346#
 甘肃卫视,http://satellitepull.cnr.cn/live/wxgsws/playlist.m3u8
 甘肃卫视,http://183.236.43.98:4111/udp/239.77.0.189:5146
 甘肃卫视,http://183.236.43.98:4111/udp/239.77.0.189:5146
-广西卫视,http://183.236.43.98:4111/udp/239.253.43.36:5146
 广西卫视,http://120.198.95.220:9901/tsfile/live/1054_1.m3u8
 广西卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000515#
+广西卫视,http://183.236.43.98:4111/udp/239.253.43.36:5146
 贵州卫视,https://live.264788.xyz/channel/guizhouweishi
-贵州卫视,http://183.236.43.98:4111/udp/239.77.1.221:5146
 贵州卫视,http://120.198.95.220:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&down=1
 贵州卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000419#
+贵州卫视,http://183.236.43.98:4111/udp/239.77.1.221:5146
 海南卫视,http://116.52.173.166:1234/947472502
 海南卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000442#
 河北卫视,http://116.52.173.166:1234/962042070
-河北卫视,http://183.236.43.98:4111/udp/239.77.1.214:5146
 河北卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000447#
-河南卫视,http://satellitepull.cnr.cn/live/wxhnws/playlist.m3u8
+河北卫视,http://183.236.43.98:4111/udp/239.77.1.214:5146
 河南卫视,http://116.52.173.166:1234/790187291
 河南卫视,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
 河南卫视,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481
-河南卫视,http://183.236.43.98:4111/udp/239.77.1.229:5146
-吉林卫视,http://satellitepull.cnr.cn/live/wxjlws/playlist.m3u8
+河南卫视,http://satellitepull.cnr.cn/live/wxhnws/playlist.m3u8
+河南卫视,http://120.198.95.220:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&down=1
 吉林卫视,http://116.52.173.166:1234/947472500
-吉林卫视,http://183.236.43.98:4111/udp/239.77.1.111:5146
+吉林卫视,http://satellitepull.cnr.cn/live/wxjlws/playlist.m3u8
 吉林卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000528#
+吉林卫视,http://183.236.43.98:4111/udp/239.77.1.111:5146
 江苏卫视,http://116.52.173.166:1234/623899368
-江苏卫视,http://183.236.43.98:4111/udp/239.77.1.18:5146
 江苏卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000177#
+江苏卫视,http://183.236.43.98:4111/udp/239.77.1.18:5146
 江西卫视,https://live.264788.xyz/channel/jiangxiweishi
 江西卫视,http://116.52.173.166:1234/783847495
-江西卫视,http://183.236.43.98:4111/udp/239.77.1.219:5146
 江西卫视,http://120.198.95.220:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&down=1
 江西卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000396#
+江西卫视,http://183.236.43.98:4111/udp/239.77.1.219:5146
 辽宁卫视,http://116.52.173.166:1234/630291707
-辽宁卫视,http://183.236.43.98:4111/udp/239.77.1.103:5146
 辽宁卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000326#
+辽宁卫视,http://183.236.43.98:4111/udp/239.77.1.103:5146
 内蒙古卫视,https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 内蒙古卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000148#
 宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 宁夏卫视,http://116.52.173.166:1234/738910535
 宁夏卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000060#
 青海卫视,http://116.52.173.166:1234/947472506
-青海卫视,http://183.236.43.98:4111/udp/239.253.43.125:5146
 青海卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000074#
+青海卫视,http://183.236.43.98:4111/udp/239.253.43.125:5146
 山东卫视,http://satellitepull.cnr.cn/live/wxsdws/playlist.m3u8
 山东卫视,http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
-山东卫视,http://183.236.43.98:4111/udp/239.77.1.142:5146
 山东卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000324#
+山东卫视,http://183.236.43.98:4111/udp/239.77.1.142:5146
 山西卫视,https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 山西卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000077#
 陕西卫视,https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 陕西卫视,http://116.52.173.166:1234/738910838
-陕西卫视,http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
-陕西卫视,http://stream.snrtv.com/sxbc-star-bgsuU2.m3u8
 陕西卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000068#
 四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-四川卫视,http://183.236.43.98:4111/udp/239.77.1.215:5146
 四川卫视,http://120.198.95.220:9901/tsfile/live/1060_1.m3u8
 四川卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000464#
-深圳卫视,http://183.236.43.98:4111/udp/239.77.0.130:5146
+四川卫视,http://183.236.43.98:4111/udp/239.77.1.215:5146
 深圳卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000176#
+深圳卫视,http://183.236.43.98:4111/udp/239.77.0.130:5146
+三沙卫视,http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
+三沙卫视,http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 三沙卫视,http://116.52.173.166:1234/961023778
-三沙卫视,http://183.236.43.98:4111/udp/239.253.43.113:5146
-三沙卫视,http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
-三沙卫视,http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 三沙卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000050000000000000589#
-天津卫视,http://183.236.43.98:4111/udp/239.77.1.141:5146
+三沙卫视,http://183.236.43.98:4111/udp/239.253.43.113:5146
 天津卫视,http://38.75.136.137:98/gslb/dsdqca/tjwshd.m3u8?auth=test20251009
 天津卫视,http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1
 天津卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000323#
+天津卫视,http://183.236.43.98:4111/udp/239.77.1.141:5146
 西藏卫视,https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 西藏卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000078#
 新疆卫视,https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 新疆卫视,http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
 新疆卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000075#
-云南卫视,http://183.236.43.98:4111/udp/239.253.43.37:5146
 云南卫视,http://38.75.136.137:98/gslb/dsdqpub/ynwshd.m3u8?auth=testpub
 云南卫视,http://120.198.95.220:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&down=1
 云南卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000038#
+云南卫视,http://183.236.43.98:4111/udp/239.253.43.37:5146
 
 🏀体育频道,#genre#
 CCTV-5,http://116.52.173.166:1234/641886683
@@ -621,7 +614,6 @@ TVBS新闻台,http://61.221.215.25:8800/hls/9/index.m3u8
 AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 探索亚洲,http://61.221.215.25:8800/hls/50/index.m3u8
 天映经典,http://fbd48279.ott.oxtvs.com/ott/?q=9222549520c295e029ec6ff9d9f66695&id=4921
-天映经典,http://74.91.26.218:82/live/tyjd.m3u8
 天映经典,http://free.cnlive.club/channel/n7e49c99a.m3u8
 纬来精采,http://61.221.215.25:8800/hls/48/index.m3u8
 中天娱乐,http://61.221.215.25:8800/hls/47/index.m3u8
@@ -636,26 +628,26 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 三立戏剧,http://61.221.215.25:8800/hls/41/index.m3u8
 
 ☘️广东频道,#genre#
-广东珠江,http://183.236.43.98:4111/udp/239.77.0.114:5146
 广东珠江,http://120.198.95.220:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&down=1
+广东珠江,http://183.236.43.98:4111/udp/239.77.0.114:5146
 广东体育,http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 广东体育,http://120.198.95.220:9901/tsfile/live/1010_1.m3u8
 广东新闻,http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 广东卫视,http://116.52.173.166:1234/608831231
 江门侨乡生活,http://183.236.43.98:4111/udp/239.77.0.202:5146
-深圳卫视,http://183.236.43.98:4111/udp/239.77.0.130:5146
 深圳卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000176#
+深圳卫视,http://183.236.43.98:4111/udp/239.77.0.130:5146
 
 ☘️浙江频道,#genre#
-浙江钱江,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+浙江钱江,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 浙江钱江都市,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
-浙江钱江台,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 浙江钱江台,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
-浙江生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+浙江钱江台,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 浙江生活,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8\r\n
-浙江经济生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
+浙江生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 浙江经济生活,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
+浙江经济生活,http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8
 浙江教育,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
 浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
@@ -684,11 +676,9 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 浙江经视,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 浙江留学,https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 浙江民生休闲,https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
-浙江数码时代,http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed
 浙江数码时代,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8\r\n
 浙江教科影院,http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 浙江教科影视,https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
-浙江公共新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 浙江休闲台,http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8
 浙江青田,http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8?zzhed
 浙江遂昌,http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
@@ -737,8 +727,6 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 余姚新闻综合,http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
 余姚姚江文化,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8zzhed
 云和新闻综合,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed
-义乌新闻综合,https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine
-义乌新闻综合,https://44911.hlsplay.aodianyun.com/tv_radio_44911/tv_channel_1796.m3u8?auth_key=4830573978-0-0-92824c2c03f95906a3c49a4aa28f1709&extra_key=Yc1XsmxOKy2UBoPM4Wy5vCPsEYqnj06taCR2SRB2Xrg2w28NPilH03KdIbbM5wgSql-VBohSnoO9AOKl94q2t2DWMftz-XB-2qUX-UjXcS80StcSZahBFjrKLivXaRjiY5r2NOMKWMKFbv-S0Bz2G6iEXgCK8yGjtrFHDcPfAQEE0pvXq0Bwy34b7We8zARN&ali_ffmpeg_version=mpengine
 中国蓝新闻,http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 中国蓝新闻,https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 东阳影视生活,http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
@@ -761,8 +749,8 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 第一财经,http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 第一财经,https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
 都市剧场,https://shcm-stream-cf1.stream.264788.xyz/cms001/ch00000090990000001203/index.m3u8
-都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 都市剧场,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
+都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 
 ☘️重庆频道,#genre#
 璧山综合,http://222.179.42.129:8181/hls1.m3u8
@@ -776,8 +764,8 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 江津新闻综合,http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 垫江综合,rtmp://play-sh.quklive.com/live/1672366847646284
 垫江综合,http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
-重庆新闻,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 重庆新闻,http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
+重庆新闻,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 
 ☘️江苏频道,#genre#
 优漫卡通,http://116.52.173.166:1234/626064703
@@ -798,6 +786,8 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 江宁新闻,rtmp://jiangning-tv-hls.cm.jstv.com/jiangning-tv/jnxwzh
 涟水综合,rtmp://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw
 涟水综合,rtmp://lianshui-tv-hls.cm.jstv.com/lianshui-tv/lsxw
+滨海新闻综合,http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+滨海新闻综合,http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
 睢宁综合,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 苏州4k,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
 苏州新闻综合,https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
@@ -811,8 +801,8 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 ☘️辽宁频道,#genre#
 
 ☘️湖南频道,#genre#
-湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODI3ODkxMyZ1dWlkPTczYTIxMTQ5MzVlMjQ2M2NiZWIwYTYwOTE5ODRmNGE2JnM9MjZhOTUzN2JiODNmZWY1OTQ3NjYwMTE2MzI4MzkwZTkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
-湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODI3ODkxMyZ1dWlkPTczYTIxMTQ5MzVlMjQ2M2NiZWIwYTYwOTE5ODRmNGE2JnM9MjZhOTUzN2JiODNmZWY1OTQ3NjYwMTE2MzI4MzkwZTkmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
+湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODMyNTcxMiZ1dWlkPTVmY2UzMDhhNDFhMDQyZjBhMjY3MjU2YWYxNjYwMDkwJnM9ZTQ2ZmIwOWFhZmY5NWNhMzdhZWFiZWI0NjI5YWMyZWImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
+湖南都市,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODMyNTcxMiZ1dWlkPTVmY2UzMDhhNDFhMDQyZjBhMjY3MjU2YWYxNjYwMDkwJnM9ZTQ2ZmIwOWFhZmY5NWNhMzdhZWFiZWI0NjI5YWMyZWImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
 湖南经视,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODE5MjgzMCZ1dWlkPTRjMGYxMWZiNzk2ZDQ4YmViM2M0ZmYzYmFjNGQyYTdhJnM9MWQ4NGIxNWM1NjI0NzY5MDk2OTllNTY3NmFjYmNlYWUmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNJSMPP360.m3u8
 湖南电视剧,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTczODI4NjMmdXVpZD1lNTlmNzM2ZmNmMjE0MWUxYjFlYTA2OWNhYWRhZTU3NiZzPWMxN2QwZTgwMTRiYWExNmI5MWMzODg2ZTJjZjZmMjljJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
 湖南爱晚,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjYyMzIwNCZ1dWlkPWMyODk3YjA2ZjI5OWMwZTNjZGVhZWZiODc1NjczYmNiLTZhMGUyNjM3JnM9OGI4NzIzMjQwY2U3ZTgzN2JlMzI4ODhmOWIzMGZlODAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNGGMPP360.m3u8
@@ -822,8 +812,8 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 衡阳新闻综合,http://220.169.109.72:802/udp/239.76.255.13:9000
 益阳新闻综合,http://220.169.100.41:10087/udp/239.76.255.15:9000
 益阳新闻综合,http://220.169.100.41:10087/udp/239.76.255.15:9000
-湘潭新闻综合,http://220.169.109.72:802/udp/239.76.255.4:9000
 湘潭新闻综合,http://220.169.100.41:10087/udp/239.76.255.4:9000
+湘潭新闻综合,http://220.169.109.72:802/udp/239.76.255.4:9000
 
 ☘️湖北频道,#genre#
 湖北综合,rtsp://111.48.34.138:1554/170000004112/10000100000000050000000002444593#
@@ -850,12 +840,15 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 广西国际,http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
 
 ☘️天津频道,#genre#
+滨海新闻,http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
+滨海综艺,http://traffic.jbh.tjbh.com/live/bhtv2/playlist.m3u8?ztianjd
+滨海影院,http://traffic.jbh.tjbh.com/live/bhtv3/playlist.m3u8?ztianjd
 津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
 津南一套,http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd
-天津卫视,http://183.236.43.98:4111/udp/239.77.1.141:5146
 天津卫视,http://38.75.136.137:98/gslb/dsdqca/tjwshd.m3u8?auth=test20251009
 天津卫视,http://120.198.95.220:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&down=1
 天津卫视,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000323#
+天津卫视,http://183.236.43.98:4111/udp/239.77.1.141:5146
 
 ☘️四川频道,#genre#
 井研综合,http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
@@ -915,10 +908,10 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 甘肃都市,https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
 
 ☘️新疆频道,#genre#
-兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
-兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 兵团五师双河新闻综合,https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
 兵团五师双河新闻综合,https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?zxinjd
+兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
+兵团五师双河新闻综合,http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
 新疆卫视,https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 新疆卫视,http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
 新疆卫视,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000075#
@@ -945,8 +938,11 @@ AMC电影,http://61.221.215.25:8800/hls/43/index.m3u8
 闻喜综合,https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
 
 ☘️安徽频道,#genre#
+安徽国际,http://vapi.91kds.cc/live2/ahtv2.m3u8?id=ahgj&apiKey=2079b631b519ec17da0bc09844eb8419
+安徽国际,http://vapi.91kds.cc/live2/ahtv2.m3u8?id=ahgj&apiKey=2079b631b519ec17da0bc09844eb8419
 安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
 安徽导视,http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8
+合肥新闻,http://vapi.91kds.cc/live1/udp.m3u8?ip=anhui-dx&apiKey=73c963d13814ce7d0e4743c5e7d033cc&id=238.1.78.111:6760
 固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 祁门综合,rtmp://tv.qmxrmt.com/chan/ch1?zanhd#rtmp://tv.qmxrmt.com/chan/ch1
@@ -1017,23 +1013,11 @@ CHC家庭影院,http://116.52.173.166:1234/644368373
 睛彩篮球,http://183.236.43.98:4111/udp/239.77.1.21:5146
 欢笑剧场,http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub
 都市剧场,https://shcm-stream-cf1.stream.264788.xyz/cms001/ch00000090990000001203/index.m3u8
-都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 都市剧场,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
-魅力足球,http://220.169.109.72:802/udp/239.76.254.72:9000
+都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
 魅力足球,http://220.169.100.41:10087/udp/239.76.254.72:9000
+魅力足球,http://220.169.109.72:802/udp/239.76.254.72:9000
 经典香港电影,http://116.52.173.166:1234/625703337
-iHOT爱院线,http://171.213.151.14:8188/udp/239.93.42.11:5140
-iHOT爱喜剧,http://171.213.151.14:8188/udp/239.93.42.9:5140
-iHOT爱都市,http://171.213.151.14:8188/udp/239.93.42.15:5140
-iHOT爱悬疑,http://171.213.151.14:8188/udp/239.93.42.12:5140
-iHOT爱赛车,http://171.213.151.14:8188/udp/239.93.42.20:5140
-iHOT爱奇谈,http://171.213.151.14:8188/udp/239.93.42.22:5140
-iHOT爱玩具,http://171.213.151.14:8188/udp/239.93.42.18:5140
-iHOT爱旅行,http://171.213.151.14:8188/udp/239.93.42.16:5140
-iHOT爱谍战,http://171.213.151.14:8188/udp/239.93.42.14:5140
-iHOT爱历史,http://171.213.151.14:8188/udp/239.93.42.13:5140
-iHOT爱动漫,http://171.213.151.14:8188/udp/239.93.42.23:5140
-iHOT爱体育,http://171.213.151.14:8188/udp/239.93.42.19:5140
 优漫卡通,http://116.52.173.166:1234/626064703
 嘉佳卡通,http://116.52.173.166:1234/614952364
 嘉佳卡通,http://183.236.43.98:4111/udp/239.77.0.179:5146
@@ -1042,7 +1026,6 @@ iHOT爱体育,http://171.213.151.14:8188/udp/239.93.42.19:5140
 金鹰卡通,http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&down=1
 金鹰卡通,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000613#
 金鹰纪实,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000343
-爱上4K,http://171.213.151.14:8188/udp/239.93.0.97:5140
 快乐垂钓,http://116.52.173.166:1234/961930263
 快乐垂钓,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000421#
 环球奇观,rtsp://111.48.34.138:1554/170000004112/99180001000000060000000000000282#
@@ -1051,7 +1034,6 @@ iHOT爱体育,http://171.213.151.14:8188/udp/239.93.42.19:5140
 
 🪁动画频道,#genre#
 新动漫,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000500
-爱动漫,http://171.213.151.14:8188/udp/239.93.42.23:5140
 优漫卡通,http://116.52.173.166:1234/626064703
 金鹰卡通,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NjYwODg0NiZ1dWlkPWMyNGUwNGNhNTFjMjRmMjM0OTdlNWRhZmEzN2U3M2Y5LTZhMGUyNjM3JnM9NGIxYmU4ZmMyNWRjMWU5ZmU2YjAwNTA1MTc5ZGVlM2ImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8
 金鹰卡通,http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&down=1
@@ -1072,4 +1054,4 @@ CCTV-15,http://116.52.173.166:1234/673168223
 潮流音乐,http://play-radio-stream3.hndt.com/now/Or5au0KN/playlist.m3u8
 
 🕘️更新时间,#genre#
-2026-12-26 10:36:49,http://116.52.173.166:1234/624878271
+2026-12-27 00:36:38,http://116.52.173.166:1234/631780421
